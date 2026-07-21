@@ -19,11 +19,11 @@ function initials(name: string) {
 
 export function CustomerReviews() {
   return (
-    <section className="bg-muted/40 py-20 md:py-28">
+    <section className="bg-muted py-20 md:py-28">
       <Container>
         <SectionHeading
           title="Customer Reviews"
-          subtitle="Real stories from shoppers across every corner of everyday living."
+          subtitle="Real stories from shoppers who chose simplicity, quality, and calm."
           centered
         />
         <div className="mt-4 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
@@ -34,7 +34,7 @@ export function CustomerReviews() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.4, delay: Math.min(index * 0.04, 0.28) }}
-              className="flex flex-col rounded-2xl bg-white p-6 shadow-sm transition-shadow duration-300 hover:shadow-md"
+              className="flex flex-col rounded-lg bg-card p-6 transition-shadow duration-300 hover:shadow-md"
             >
               <div className="flex items-center gap-3">
                 {t.avatar ? (
@@ -54,9 +54,9 @@ export function CustomerReviews() {
 
               <div className="mt-4 flex items-center gap-2">
                 <StarRating rating={t.rating} showCount={false} size="sm" />
-                <span className="inline-flex items-center gap-1 rounded-full bg-primary/8 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-primary">
+                <span className="inline-flex items-center gap-1 rounded-full bg-muted px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-primary">
                   <BadgeCheck className="h-3 w-3" />
-                  Verified
+                  Verified Purchase
                 </span>
               </div>
 

@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
 import { featuredCollections } from "@/data/homepage";
 import { Container } from "@/components/ui/container";
@@ -12,41 +13,44 @@ export function FeaturedCollections() {
     <section className="py-20 md:py-28">
       <Container>
         <SectionHeading
-          title="Featured Collections"
-          subtitle="Three editorial edits spanning home, smart living, and everyday favorites."
+          title="Curated Collections"
+          subtitle="Four editorial edits for the rooms and rituals that shape everyday life."
           centered
         />
-        <div className="relative mt-6 grid gap-6 md:grid-cols-3 md:gap-0">
+        <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6">
           {featuredCollections.map((collection, index) => (
             <motion.div
               key={collection.id}
-              initial={{ opacity: 0, y: 28 }}
+              initial={{ opacity: 0, y: 24 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ duration: 0.55, delay: index * 0.1 }}
-              className={index === 1 ? "md:z-10 md:-mx-3 md:scale-[1.03]" : "md:z-0"}
+              transition={{ duration: 0.55, delay: index * 0.08 }}
             >
               <Link
                 href={collection.href}
-                className="group relative block aspect-[3/4] overflow-hidden rounded-2xl bg-muted shadow-sm transition-all duration-500 hover:-translate-y-2 hover:shadow-xl"
+                className="group relative block aspect-[3/4] overflow-hidden rounded-lg bg-muted"
               >
                 <Image
                   src={collection.image}
                   alt={collection.title}
                   fill
-                  className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
-                  sizes="(max-width: 768px) 100vw, 33vw"
+                  className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+                  sizes="(max-width: 768px) 50vw, 25vw"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/20 to-transparent" />
-                <div className="absolute inset-x-0 bottom-0 p-6 md:p-8">
-                  <h3 className="text-2xl font-semibold tracking-tight text-white md:text-3xl">
+                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent transition-opacity duration-500 group-hover:from-black/70" />
+                <div className="absolute inset-x-0 bottom-0 p-6 md:p-7">
+                  <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-white/70">
+                    {collection.label}
+                  </p>
+                  <h3 className="mt-2 font-serif text-2xl tracking-tight text-white md:text-3xl">
                     {collection.title}
                   </h3>
-                  <p className="mt-2 max-w-xs text-sm text-white/85 md:text-base">
+                  <p className="mt-2 max-w-[220px] text-sm leading-relaxed text-white/75">
                     {collection.subtitle}
                   </p>
-                  <span className="mt-4 inline-block text-xs font-semibold uppercase tracking-[0.16em] text-secondary transition-colors group-hover:text-accent">
-                    Explore →
+                  <span className="mt-5 inline-flex items-center gap-1.5 text-xs font-medium uppercase tracking-[0.14em] text-secondary transition-transform duration-300 group-hover:translate-x-1">
+                    Explore
+                    <ArrowRight className="h-3.5 w-3.5" />
                   </span>
                 </div>
               </Link>

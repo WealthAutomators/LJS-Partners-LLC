@@ -196,7 +196,7 @@ export const privacyPolicy = {
       content:
         "You may request access to, correction of, or deletion of your personal data at any time by contacting us at " +
         company.email +
-        ". Iowa residents have additional rights under applicable state privacy laws.",
+        ". Texas residents have additional rights under applicable state privacy laws.",
     },
     {
       title: "Contact",
@@ -234,7 +234,7 @@ export const termsPolicy = {
     {
       title: "Governing Law",
       content:
-        "These terms are governed by the laws of the State of Iowa, United States. Any disputes shall be resolved in the courts of Peosta, Iowa.",
+        "These terms are governed by the laws of the State of Texas, United States. Any disputes shall be resolved in the courts of Walker County, Texas.",
     },
   ],
 };

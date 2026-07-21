@@ -38,7 +38,7 @@ export const ProductCard = memo(function ProductCard({ product, className }: Pro
   return (
     <>
       <motion.div
-        className={cn("group relative flex flex-col", className)}
+        className={cn("group relative flex flex-col transition-shadow duration-300 hover:shadow-md rounded-xl", className)}
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
         initial={{ opacity: 0, y: 12 }}
@@ -126,7 +126,7 @@ export const ProductCard = memo(function ProductCard({ product, className }: Pro
               ) : (
                 <>
                   <ShoppingBag className="h-4 w-4" />
-                  Add to Cart
+                  Quick Add
                 </>
               )}
             </Button>

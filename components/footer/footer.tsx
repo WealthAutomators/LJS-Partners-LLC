@@ -7,7 +7,7 @@ import { Separator } from "@/components/ui/separator";
 
 export function Footer() {
   return (
-    <footer className="bg-white">
+    <footer className="bg-card">
       <Container className="py-20 md:py-28">
         <div className="mb-16 max-w-md">
           <Image
@@ -25,10 +25,10 @@ export function Footer() {
         <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-4 lg:gap-16">
           <div>
             <h3 className="mb-6 text-[11px] font-semibold uppercase tracking-[0.2em] text-foreground">
-              Shop
+              Collections
             </h3>
             <ul className="space-y-3.5">
-              {footerLinks.shop.map((link) => (
+              {footerLinks.collections.map((link) => (
                 <li key={link.label}>
                   <Link
                     href={link.href}
@@ -43,10 +43,10 @@ export function Footer() {
 
           <div>
             <h3 className="mb-6 text-[11px] font-semibold uppercase tracking-[0.2em] text-foreground">
-              Customer Care
+              Company
             </h3>
             <ul className="space-y-3.5">
-              {footerLinks.customerCare.map((link) => (
+              {footerLinks.company.map((link) => (
                 <li key={link.label}>
                   <Link
                     href={link.href}
@@ -61,10 +61,10 @@ export function Footer() {
 
           <div>
             <h3 className="mb-6 text-[11px] font-semibold uppercase tracking-[0.2em] text-foreground">
-              Policies
+              Support
             </h3>
             <ul className="space-y-3.5">
-              {footerLinks.policies.map((link) => (
+              {footerLinks.support.map((link) => (
                 <li key={link.label}>
                   <Link
                     href={link.href}
@@ -95,7 +95,7 @@ export function Footer() {
               <li className="pt-2 leading-relaxed">
                 {company.address.street}
                 <br />
-                {company.address.city}, {company.address.state}
+                {company.address.city}, {company.address.state} {company.address.zip}
               </li>
               <li>
                 <a

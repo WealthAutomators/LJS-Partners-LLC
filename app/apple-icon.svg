@@ -1,14 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180" fill="none">
-  <rect width="180" height="180" rx="40" fill="#0F4C81"/>
-  <text
-    x="90"
-    y="98"
-    text-anchor="middle"
-    dominant-baseline="middle"
-    fill="#D4A017"
-    font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
-    font-size="58"
-    font-weight="700"
-    letter-spacing="2"
-  >CJ</text>
+  <rect width="180" height="180" rx="40" fill="#4B5D4A"/>
+  <path d="M56 124V56h20c14 0 24 9 24 22.5 0 9.5-5 17.2-13.5 20.5L110 124h-21l-15.5-24.5H68V124H56z" fill="#FFFFFF"/>
+  <path d="M68 76h10c6 0 10 3.5 10 8.5s-4 8.5-10 8.5H68V76z" fill="#FFFFFF"/>
+  <path d="M118 59c13 10.5 17.5 23.5 13 38-15-2-25.5-13-27.5-28 15-4.5 23.5-2 14.5-10z" fill="#C8A97E"/>
 </svg>

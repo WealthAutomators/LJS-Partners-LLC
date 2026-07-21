@@ -1,24 +1,49 @@
 import { NavLink } from "@/types";
 
-export const navigationLinks: NavLink[] = [
+export const leftNavLinks: NavLink[] = [
   { label: "Home", href: "/" },
-  { label: "Collections", href: "/categories" },
   { label: "Shop", href: "/shop" },
-  { label: "New Arrivals", href: "/new-arrivals" },
-  { label: "Best Sellers", href: "/best-sellers" },
-  { label: "Deals", href: "/shop?sale=true" },
+  { label: "Collections", href: "/categories" },
+];
+
+export const rightNavLinks: NavLink[] = [
+  { label: "Journal", href: "/about" },
+  { label: "About", href: "/about" },
   { label: "Contact", href: "/contact" },
 ];
 
-/** Kept for backwards compatibility with any remaining references */
-export const leftNavLinks: NavLink[] = navigationLinks.slice(0, 4);
-export const rightNavLinks: NavLink[] = navigationLinks.slice(4);
+export const navigationLinks: NavLink[] = [...leftNavLinks, ...rightNavLinks];
 
 export const announcementText = "Free Shipping On Orders Over $50";
 
 export const utilityBarLinks: { label: string; href: string }[] = [];
 
 export const footerLinks = {
+  collections: [
+    { label: "Living Room", href: "/categories/home-kitchen" },
+    { label: "Kitchen", href: "/categories/home-kitchen" },
+    { label: "Workspace", href: "/categories/office-supplies" },
+    { label: "Outdoor Living", href: "/categories/sports-outdoors" },
+    { label: "Shop All", href: "/shop" },
+    { label: "New Arrivals", href: "/new-arrivals" },
+  ],
+  company: [
+    { label: "About Us", href: "/about" },
+    { label: "Our Story", href: "/about" },
+    { label: "Best Sellers", href: "/best-sellers" },
+    { label: "Collections", href: "/categories" },
+  ],
+  support: [
+    { label: "FAQs", href: "/faq" },
+    { label: "Shipping", href: "/shipping" },
+    { label: "Returns", href: "/returns" },
+    { label: "Track Order", href: "/track-order" },
+    { label: "Refund Policy", href: "/refund" },
+  ],
+  contact: [
+    { label: "Contact Us", href: "/contact" },
+  ],
+  /** Kept for backwards compatibility */
   shop: [
     { label: "Shop All", href: "/shop" },
     { label: "Collections", href: "/categories" },
@@ -40,12 +65,7 @@ export const footerLinks = {
     { label: "Refund Policy", href: "/refund" },
     { label: "About Us", href: "/about" },
   ],
-  contact: [
-    { label: "Contact Us", href: "/contact" },
-    { label: "About Us", href: "/about" },
-  ],
-  /** Kept for backwards compatibility */
-  support: [
+  support_legacy: [
     { label: "FAQs", href: "/faq" },
     { label: "Shipping", href: "/shipping" },
     { label: "Returns", href: "/returns" },

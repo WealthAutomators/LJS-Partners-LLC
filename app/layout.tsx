@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Manrope } from "next/font/google";
+import { Manrope, DM_Serif_Display } from "next/font/google";
 import "./globals.css";
 import { SiteHeader } from "@/components/navbar/site-header";
 import { Footer } from "@/components/footer/footer";
@@ -11,7 +11,13 @@ const manrope = Manrope({
   subsets: ["latin"],
 });
 
-const siteUrl = "https://cjoystorellc.com";
+const dmSerif = DM_Serif_Display({
+  variable: "--font-dm-serif",
+  subsets: ["latin"],
+  weight: "400",
+});
+
+const siteUrl = "https://ljspartnersllc.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -48,6 +54,7 @@ const organizationSchema = {
     streetAddress: company.address.street,
     addressLocality: company.address.city,
     addressRegion: company.address.state,
+    postalCode: company.address.zip,
     addressCountry: company.address.country,
   },
   sameAs: [
@@ -63,7 +70,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${manrope.variable} h-full antialiased`}>
+    <html lang="en" className={`${manrope.variable} ${dmSerif.variable} h-full antialiased`}>
       <body className="flex min-h-full flex-col bg-background text-[16px] md:text-[17px]">
         <script
           type="application/ld+json"

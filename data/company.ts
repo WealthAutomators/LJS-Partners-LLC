@@ -1,21 +1,21 @@
 export const company = {
-  name: "CJOY STORE LLC",
-  tagline: "Designed Around Everyday Living.",
+  name: "LJS Partners LLC",
+  tagline: "Simple Choices. Better Living.",
   description:
-    "CJOY STORE LLC is a modern lifestyle retailer offering thoughtfully curated essentials — from home and electronics to beauty, fashion, and family favorites — designed for bright, elevated everyday living.",
-  email: "cjoystorellc@gmail.com",
+    "LJS Partners LLC is a Scandinavian-inspired lifestyle boutique offering thoughtfully curated essentials for the home — from kitchen and living spaces to beauty, fashion, and everyday comforts — designed for warmth, functionality, and timeless style.",
+  email: "Ljsamz2025@gmail.com",
   address: {
-    street: "8264 KALB RIDGE STREET",
-    city: "PEOSTA",
-    state: "IA",
-    zip: "",
+    street: "1650 7TH ST",
+    city: "HUNTSVILLE",
+    state: "TX",
+    zip: "77320",
     country: "United States",
   },
   social: {
-    facebook: "https://facebook.com/cjoystorellc",
-    twitter: "https://twitter.com/cjoystorellc",
-    pinterest: "https://pinterest.com/cjoystorellc",
+    facebook: "https://facebook.com/ljspartnersllc",
+    twitter: "https://twitter.com/ljspartnersllc",
+    pinterest: "https://pinterest.com/ljspartnersllc",
   },
   hours: "Mon–Fri: 9am–6pm CST",
-  copyright: `© ${new Date().getFullYear()} CJOY STORE LLC. All rights reserved.`,
+  copyright: `© ${new Date().getFullYear()} LJS Partners LLC. All rights reserved.`,
 };

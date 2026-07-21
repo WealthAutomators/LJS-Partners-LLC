@@ -26,15 +26,16 @@ export default function AboutPage() {
           </div>
           <PageSection title="Our Story">
             <p>
-              CJOY STORE LLC was founded with a simple mission: design shopping around everyday
-              living. From electronics and home essentials to beauty, fashion, and family favorites —
-              we curate a bright, modern collection that balances form, function, and lasting quality.
+              {company.name} was founded with a simple mission: help people create homes
+              filled with warmth, function, and timeless design. From kitchen essentials and
+              living room comforts to beauty, fashion, and family favorites — we curate a
+              Scandinavian-inspired collection that balances form, quality, and intentional living.
             </p>
             <p className="mt-4">
-              Based in Peosta, Iowa, we partner with trusted suppliers to offer premium products
-              without compromise. Every piece in our catalog is chosen with intention, and our team
-              is dedicated to making your shopping experience welcoming, clear, and effortless from
-              browsing to checkout.
+              Based in Huntsville, Texas, we partner with trusted suppliers to offer premium
+              products without compromise. Every piece in our catalog is chosen with intention,
+              and our team is dedicated to making your shopping experience welcoming, clear,
+              and effortless from browsing to checkout.
             </p>
           </PageSection>
         </div>

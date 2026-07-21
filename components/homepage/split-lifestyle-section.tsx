@@ -8,6 +8,8 @@ import { Container } from "@/components/ui/container";
 import { Button } from "@/components/ui/button";
 
 export function SplitLifestyleSection() {
+  const [line1, line2] = aboutSection.title.split("\n");
+
   return (
     <section className="py-20 md:py-28">
       <Container>
@@ -17,11 +19,11 @@ export function SplitLifestyleSection() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="relative min-h-[420px] overflow-hidden rounded-2xl bg-muted lg:min-h-[560px]"
+            className="relative min-h-[420px] overflow-hidden rounded-lg bg-muted lg:min-h-[560px]"
           >
             <Image
               src={aboutSection.image}
-              alt={aboutSection.title}
+              alt={aboutSection.title.replace("\n", " ")}
               fill
               className="object-cover"
               sizes="(max-width: 1024px) 100vw, 50vw"
@@ -35,10 +37,16 @@ export function SplitLifestyleSection() {
             className="flex max-w-lg flex-col justify-center lg:py-12"
           >
             <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-secondary">
-              Lifestyle
+              Our Philosophy
             </p>
-            <h2 className="mt-4 text-3xl font-semibold tracking-tight md:text-4xl lg:text-[2.75rem] lg:leading-[1.15]">
-              {aboutSection.title}
+            <h2 className="mt-4 font-serif text-3xl tracking-tight md:text-4xl lg:text-[2.75rem] lg:leading-[1.15]">
+              {line1}
+              {line2 && (
+                <>
+                  <br />
+                  {line2}
+                </>
+              )}
             </h2>
             <p className="mt-6 text-base leading-relaxed text-muted-foreground md:text-lg">
               {aboutSection.description}
