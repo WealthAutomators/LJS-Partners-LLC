@@ -4,13 +4,6 @@ export const company = {
   description:
     "LJS Partners LLC is a Scandinavian-inspired lifestyle boutique offering thoughtfully curated essentials for the home — from kitchen and living spaces to beauty, fashion, and everyday comforts — designed for warmth, functionality, and timeless style.",
   email: "Ljsamz2025@gmail.com",
-  address: {
-    street: "1650 7TH ST",
-    city: "HUNTSVILLE",
-    state: "TX",
-    zip: "77320",
-    country: "United States",
-  },
   social: {
     facebook: "https://facebook.com/ljspartnersllc",
     twitter: "https://twitter.com/ljspartnersllc",

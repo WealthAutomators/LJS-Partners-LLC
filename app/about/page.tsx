@@ -32,7 +32,7 @@ export default function AboutPage() {
               Scandinavian-inspired collection that balances form, quality, and intentional living.
             </p>
             <p className="mt-4">
-              Based in Huntsville, Texas, we partner with trusted suppliers to offer premium
+              We partner with trusted suppliers to offer premium
               products without compromise. Every piece in our catalog is chosen with intention,
               and our team is dedicated to making your shopping experience welcoming, clear,
               and effortless from browsing to checkout.
